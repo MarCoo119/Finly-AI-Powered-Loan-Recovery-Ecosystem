@@ -1,4 +1,3 @@
-# Finly-credit-assistant
 # Finly – AI-Powered Loan Recovery Ecosystem
 
 An end-to-end, closed-loop loan recovery ecosystem designed to shift Non-Banking Financial Company (NBFC) debt collection from a reactive, one-size-fits-all process into a proactive, customer-centric operation.
