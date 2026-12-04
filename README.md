@@ -34,6 +34,3 @@ The integrated recovery workflow is projected to deliver:
 * **Lower operational overhead** by automating routine collection agent workflows
 * **Higher customer retention** by replacing repetitive collection pressure with empathetic, structured support
 
----
-├── requirements.txt               # Python dependencies
-└── README.md
